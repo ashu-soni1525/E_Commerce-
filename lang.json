@@ -1,0 +1,2766 @@
+{
+  "ALREADY_EXISTS": {
+    "en": "User already exists either with email or mobile.",
+    "ar": ""
+  },
+  "ADMIN_SUB_ADMIN_ALREADY_EXISTS": {
+    "en": "Admin already exists either with email or mobile.",
+    "ar": ""
+  },
+  "OTP_SENT": {
+    "en": "OTP sent successfully to your mobile number.",
+    "ar": ""
+  },
+  "EMAIL_OTP_SENT": {
+    "en": "OTP sent successfully to your email.",
+    "ar": ""
+  },
+  "ERROR_OCCUR": {
+    "en": "Something went wrong.",
+    "ar": ""
+  },
+  "GET_LIST": {
+    "en": "List fetched successfully.",
+    "ar": ""
+  },
+  "LIST_EMPTY": {
+    "en": "List is empty.",
+    "ar": ""
+  },
+  "INVALID_MOBILE_OTP": {
+    "en": "Invalid mobile OTP.",
+    "ar": ""
+  },
+  "INVALID_STATUS": {
+    "en": "Invalid status.",
+    "ar": ""
+  },
+  "TITLE_EMPTY": {
+    "en": "Please enter title.",
+    "al": ""
+  },
+  "INVALID_EMAIL_OTP": {
+    "en": "Invalid email OTP.",
+    "ar": ""
+  },
+  "EMAIL_EXIST": {
+    "en": "This email id is already registered.",
+    "ar": ""
+  },
+  "INAVALID_EMAIL": {
+    "en": "Invalid email format.",
+    "ar": ""
+  },
+  "NO_USER_EXIST": {
+    "en": "User is not registered.",
+    "ar": ""
+  },
+  "MOBILE_EXIST": {
+    "en": "This mobile number is already registered.",
+    "ar": ""
+  },
+  "USERNAME_EXIST": {
+    "en": "This username is already registered.",
+    "ar": ""
+  },
+  "ACCOUNT_LOGIN": {
+    "en": "Account login successfully",
+    "ar": ""
+  },
+  "INVALID_LOGIN": {
+    "en": "Invalid email or pass code.",
+    "ar": ""
+  },
+  "PASSWORD_EMPTY": {
+    "en": "Please enter your pass code.",
+    "ar": ""
+  },
+  "ACCOUNT_DE_ACTIVE": {
+    "en": "Account is deactivated. Please contact to administrator.",
+    "ar": ""
+  },
+  "INVALID_LOGIN_MOBILE": {
+    "en": "Invalid mobile number or password.",
+    "ar": ""
+  },
+  "PASSWORD_CHANGED": {
+    "en": "Password changed successfully.",
+    "ar": ""
+  },
+  "PASSWORD_RESET_SUCCESS": {
+    "en": "Password reset successfully.",
+    "ar": ""
+  },
+  "OLD_PASSWORD_REQUIRED": {
+    "en": "Old password is required",
+    "ar": ""
+  },
+  "ACCESS_TOKEN_REQUIRED": {
+    "en": "Access token is required",
+    "ar": ""
+  },
+  "NEW_PASSWORD_REQUIRED": {
+    "en": "New password is required",
+    "ar": ""
+  },
+  "INVALID_OLD_PASSWORD": {
+    "en": "You have entered an incorrect old password.",
+    "ar": ""
+  },
+  "OTP_SUCCESSFULLY_SEND": {
+    "en": "OTP successfully send.",
+    "ar": ""
+  },
+  "OTP_INCORRECT": {
+    "en": "You have entered an incorrect OTP.",
+    "ar": ""
+  },
+  "OTP_VERIFIED": {
+    "en": "OTP verified successfully.",
+    "ar": ""
+  },
+  "OTP_NOT_VERIFIED": {
+    "en": "Invalid OTP, Please try again.",
+    "ar": ""
+  },
+  "OTP_SENT_AGAIN": {
+    "en": "OTP sent successfully to your mobile again.",
+    "ar": ""
+  },
+  "USER_UPDATE_SUCCESS": {
+    "en": "User profile updated successfully.",
+    "ar": ""
+  },
+  "PRODUCT_UPDATE_SUCCESS": {
+    "en": "Product details updated successfully.",
+    "ar": ""
+  },
+  "USER_TYPE_REQUIRED": {
+    "en": "User type is required.",
+    "ar": ""
+  },
+  "REGISTRATION_TYPE_REQUIRED": {
+    "en": "Registration type is required.",
+    "ar": ""
+  },
+  "PROFILE_DETAILS": {
+    "en": "Profile details fetched successfully.",
+    "ar": ""
+  },
+  "NOT_AUTHORIZED": {
+    "en": "You are not authorized to access this app",
+    "ar": ""
+  },
+  "ADMIN_NOT_FOUND": {
+    "en": "Admin not found.",
+    "ar": ""
+  },
+  "DETAILS_FETCHED": {
+    "en": "Details fetched successfully.",
+    "ar": ""
+  },
+  "NOT_FOUND": {
+    "en": "Not found",
+    "ar": ""
+  },
+  "CATEGORY_ALREADY_EXIST": {
+    "en": "This category already exists.",
+    "ar": ""
+  },
+  "BANNER_ALREADY_EXIST": {
+    "en": "This banner already exists.",
+    "ar": ""
+  },
+  "CATEGORY_ADDED": {
+    "en": "Category has been added successfully into the system.",
+    "ar": ""
+  },
+  "BANNER_ADDED": {
+    "en": "Banner has been added successfully into the system.",
+    "ar": ""
+  },
+  "CATEGORY_UPDATED": {
+    "en": "Category updated successfully.",
+    "ar": ""
+  },
+  "BANNER_UPDATED": {
+    "en": "Banner updated successfully.",
+    "ar": ""
+  },
+  "BANNER_DELETED": {
+    "en": "Banner deleted successfully.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_ADDED": {
+    "en": "Email template added successfully.",
+    "ar": ""
+  },
+  "MOBILE_NOT_VERIFIED": {
+    "en": "Your mobile is not verified. Please verify your mobile to login.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_UPDATED": {
+    "en": "Email template updated successfully.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_ALREADY_EXIST": {
+    "en": "This email template already exists.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_STATUS_UPDATED": {
+    "en": "Email template status updated successfully.",
+    "ar": ""
+  },
+  "CATEGORY_STATUS_UPDATED": {
+    "en": "Category status updated successfully.",
+    "ar": ""
+  },
+  "PRODUCT_STATUS_UPDATED": {
+    "en": "Product status updated successfully.",
+    "ar": ""
+  },
+  "MOBILE_VERIFIED": {
+    "en": "Mobile verified successfully",
+    "ar": ""
+  },
+  "EMAIL_VERIFIED": {
+    "en": "Email verified successfully",
+    "ar": ""
+  },
+  "SUB_ADMIN_ADD_SUCCESS": {
+    "en": "Sub Admin added successfully.",
+    "ar": ""
+  },
+  "SETTINGS_UPDATED_SUCCESSFULLY": {
+    "en": "Settings updated successfully",
+    "ar": ""
+  },
+  "NO_USER_FOUND": {
+    "en": "No user found",
+    "ar": ""
+  },
+  "ADMIN_UPDATE_SUCCESS": {
+    "en": "Admin profile updated successfully. ",
+    "ar": ""
+  },
+  "SUB_ADMIN_UPDATE_SUCCESS": {
+    "en": "Sub Admin details updated successfully. ",
+    "ar": ""
+  },
+  "UPDATE_SUCCESS": {
+    "en": "Static content details updated successfully. ",
+    "ar": ""
+  },
+  "STATIC_ADDED_SUCCESS": {
+    "en": "Static content added successfully. ",
+    "ar": ""
+  },
+  "STATIC_STATUS_UPDATE": {
+    "en": "Static content status updated successfully. ",
+    "ar": ""
+  },
+  "STATIC_CONTENT_NOT_FOUND": {
+    "en": "Static content not found. ",
+    "ar": ""
+  },
+  "SUB_ADMIN_NOT_FOUND": {
+    "en": "Sub Admin not found. ",
+    "ar": ""
+  },
+  "NOTIFICATION_CREATED": {
+    "en": "Notification send successfully.",
+    "ar": ""
+  },
+  "EMAIL_SENT": {
+    "en": "Reset password link has been sent to your email successfully.",
+    "ar": ""
+  },
+  "ADMIN_INVALID_LOGIN": {
+    "en": "Invalid email ID or password.",
+    "al": ""
+  },
+  "NOTIFICATION_TOGGLE_UPDATED": {
+    "en": "Notification toggle updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "FAQ_EXIST": {
+    "en": "FAQ with same title already exists.",
+    "ar": "يوجد قائمة أسئلة شائعة بهذا الاسم مسبقاً."
+  },
+  "FAQ_CREATED": {
+    "en": "FAQ created successfully.",
+    "ar": "تم إنشاء قسم الأسئلة الشائعة بنجاح."
+  },
+  "FAQ_UPDATED": {
+    "en": "FAQ updated successfully.",
+    "ar": "تم تحديث قسم الأسئلة الشائعة بنجاح."
+  },
+  "ID_UNAVAILABLE": {
+    "en": "Requested data not found with given ID.",
+    "ar": "لم يتم العثور على البيانات المطلوبة بالهوية التي تم إدخالها."
+  },
+  "FAQ_DELETED": {
+    "en": "FAQ deleted successfully.",
+    "ar": "تم حذف قسم الأسئلة الشائعة بنجاح."
+  },
+  "FAQ_STATUS_UPDATE": {
+    "en": "FAQ status updated successfully.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "SOCIAL_ID_EXIST": {
+    "en": "Social ID already exist.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "PRODUCT_EXIST": {
+    "en": "Product already exist.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "SOCIAL_ID_REQUIRED": {
+    "en": "Social id is required in case of social signup.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "SOCIAL_ACCOUNT_NOT_EXIST": {
+    "en": "User not found with this social ID.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "REFRESH_TOKEN_EMPTY": {
+    "en": "Please provide refresh token.",
+    "ar": "تم تحديث حالة الأسئلة الشائعة بنجاح."
+  },
+  "INVALID_REF_TOKEN": {
+    "en": "Invalid refresh token.",
+    "al": "Kredencialet referuese te pavlefshme"
+  },
+  "TOKEN_REGENERATE": {
+    "en": "Token regenerated successfully.",
+    "al": "Kredencialet u rigjeneruan me sukses"
+  },
+  "EMAIL_TEMPLATE_STATUS_UPDATE": {
+    "en": "Email Template status updated successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_NOT_FOUND": {
+    "en": "Mobile number not found. Please enter a valid mobile number.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_INACTIVE": {
+    "en": "User is inactive by Admin please contact to admin.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "ACCOUNT_INACTIVE": {
+    "en": "Your account is inactive please contact to admin.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "DOB_REQUIRED": {
+    "en": "DOB field is a required field.",
+    "ar": ""
+  },
+  "LOGOUT": {
+    "en": "User logged out successfully.",
+    "ar": "لا يمكن أن يكون النوع فارغًا ، سواء أكان تاجرًا أم وكيلً."
+  },
+  "UNAUTHENTICATED": {
+    "en": "Admin have deactivated or deleted your account.",
+    "ar": "لا يمكن أن يكون النوع فارغًا ، سواء أكان تاجرًا أم وكيلً."
+  },
+  "MOBILE_OTP_EXPIRED": {
+    "en": "Your mobile otp is expired.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PASSWORD_SAME_ERORR": {
+    "en": "Old password and new password cannot be the same.",
+    "al": ""
+  },
+  "EMAIL_REQUIRED": {
+    "en": "Email field required.",
+    "ar": ""
+  },
+  "PASSWORD_REQUIRED": {
+    "en": "Password field required.",
+    "ar": ""
+  },
+  "FIRST_NAME_REQUIRED": {
+    "en": "FirstName field required.",
+    "ar": ""
+  },
+  "USERNAME_REQUIRED": {
+    "en": "User name field required.",
+    "ar": ""
+  },
+  "FULLNAME_REQUIRED": {
+    "en": "Full name field required.",
+    "ar": ""
+  },
+  "COUNTRY_CODE_REQUIRED": {
+    "en": "Country Code field required.",
+    "ar": ""
+  },
+  "MOBILE_OTP_ID_REQUIRED": {
+    "en": "OTP Id required.",
+    "ar": ""
+  },
+  "EMAIL_OTP_ID_REQUIRED": {
+    "en": "OTP Id required.",
+    "ar": ""
+  },
+  "COUNTRY_REQUIRED": {
+    "en": "Country field required.",
+    "ar": ""
+  },
+  "MOBILE_REQUIRED": {
+    "en": "Mobile number is required.",
+    "ar": ""
+  },
+  "INVALID_MOBILE_NUMBER": {
+    "en": "Invalid mobile number format.",
+    "ar": ""
+  },
+  "PASS_CODE_CREATED": {
+    "en": "Passcode created.",
+    "ar": ""
+  },
+  "UPDATE_PROFILE_PIC": {
+    "en": "Profile pic updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "IMAGE_REQUIRED": {
+    "en": "Image is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "KYC_DOC_REQUIRED": {
+    "en": "To proceed KYC please upload at least one document image.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PASS_CODE_REQUIRED": {
+    "en": "Passcode is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PASS_CODE_LENGTH_MIN": {
+    "en": "Passcode length should be at least six digits.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PASS_CODE_LENGTH_MAX": {
+    "en": "Passcode length should not exceed six digits.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "OTP_REQUIRED": {
+    "en": "Otp is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "STATUS_UPDATE": {
+    "en": "Status updated successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "ADMIN_NOT_EXIST": {
+    "en": "Admin does not exist.",
+    "ar": "فشل حفظ مستند الهوية. يرجى التحقق من المعلومات التي قدمتها والمحاولة مرة أخرى."
+  },
+  "ADMIN_SETTING_ALREADY_ADDED": {
+    "en": "Admin setting already exists.",
+    "ar": "تمت إضافة إعدادات المسؤول بالفعل. يرجى التحقق من المعلومات التي قدمتها والمحاولة مرة أخرى."
+  },
+  "PROFILE_PIC_REQUIRED": {
+    "en": "Profile picture is required.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "PROFILE_LIST": {
+    "en": "Profile fetched successfully.",
+    "ar": "تم حذف مساعد المدير بنجاح."
+  },
+  "LINK_INVALID": {
+    "en": "Link is not valid",
+    "ar": "يجب أن يكون عدد كوبونات المستخدم أكبر من أو يساوي 1."
+  },
+  "PASSWORD_SAME_ERROR": {
+    "en": "Old password and new password cannot be the same.",
+    "ar": "لا يمكن أن يكون كلمة المرور القديمة والجديدة متطابقتين."
+  },
+  "COUNTRY_LIST": {
+    "en": "Country list fetched successfully.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "CONTENT_LIST": {
+    "en": "Content fetched successfully.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "COUNTRY_NAME_EMPTY": {
+    "en": "Country name is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "ISO_CODE_EMPTY": {
+    "en": "ISO code is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "SLUG_EMPTY": {
+    "en": "Slug is required.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "CONTENT_NOT_FOUND": {
+    "en": "Content not found by this slug.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "NOTIFICATION_STATUS_UPDATED": {
+    "en": "Notification status updated successfully.",
+    "ar": "تم جلب قائمة البلدان بنجاح."
+  },
+  "USER_DELETED": {
+    "en": "User account deleted successfully.",
+    "ar": "تم إرسال التقييم بنجاح."
+  },
+  "ID_REQUIRED": {
+    "en": "ID is required.",
+    "ar": "السائح غير موجود."
+  },
+  "STATUS_IS_REQUIRED": {
+    "en": "Status is required.",
+    "ar": "السائح غير موجود."
+  },
+  "GLOBAL_SETTING": {
+    "en": "Global setting details fetch successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AMOUNT_NOT_LESS_THAN_ZERO": {
+    "en": "Amount must be greater than 0.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "INVALID_MONGODB_ID": {
+    "en": "Given id is not valid please give valid id",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "USER_ALREADY_DELETED": {
+    "en": "User is already deleted.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "TRANSACTION_DETAILS": {
+    "en": "Transaction details fetched successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AMOUNT_ADD_SUCCESS": {
+    "en": "Amount added successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "PRODUCT_ADD_SUCCESS": {
+    "en": "Product added successfully.",
+    "ar": "الرجاء إدخال عنوان البريد الإلكتروني الخاص بك."
+  },
+  "AMOUNT_EMPTY": {
+    "en": "Amount cannot be empty.",
+    "ar": "لا يمكن أن يكون مبلغ الكوبون فارغًا."
+  },
+  "AMOUNT_SHOULD_BE_GREATER_THAN_0": {
+    "en": "Amount should be greater than 0.",
+    "ar": "يجب أن يكون مبلغ الكوبون أكبر من 0."
+  },
+  "AMOUNT_SHOULD_BE_NUMERIC": {
+    "en": "Amount should be a numeric value.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "FIRST_NAME_MIN_LENGTH_3": {
+    "en": "First name should have a minimum of 3 characters.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "USERNAME_MIN_LENGTH_3": {
+    "en": "User name should have a minimum of 3 characters.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "FULLNAME_MIN_LENGTH_3": {
+    "en": "Full name should have a minimum of 3 characters.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "EMAIL_EMPTY": {
+    "en": "Please enter email.",
+    "ar": "يجب أن يكون مبلغ الكوبون قيمة رقمية."
+  },
+  "CURRENCY_FROM": {
+    "en": "Please provide currency from.",
+    "ar": ""
+  },
+  "CURRENCY_TO": {
+    "en": "Please provide currenct to.",
+    "ar": ""
+  },
+  "OLDPASSWORD_EMPTY": {
+    "en": "Please enter old password.",
+    "ar": "بطاقة الخدش بهذا الرمز موجودة بالفعل."
+  },
+  "NEWPASSWORD_EMPTY": {
+    "en": "Please enter new password.",
+    "ar": "بطاقة الخدش بهذا الرمز موجودة بالفعل."
+  },
+  "USERNAME_STATUS_FETCHED": {
+    "en": "Username status fetched successfully. ",
+    "ar": ""
+  },
+  "SOCIAL_ID_STATUS_FETCHED": {
+    "en": "Social id fetched successfully. ",
+    "ar": ""
+  },
+  "SIGNUP_MOBILE_VERIFY_NEW": {
+    "en": "OTP sent successfully to your mobile number.",
+    "al": ""
+  },
+  "MANUALLY_REGISTERED": {
+    "en": "You have registered manually.",
+    "al": ""
+  },
+  "INVALID_TOKEN": {
+    "en": "Invalid Token.",
+    "al": ""
+  },
+  "EMAIL_DOES_NOT_MATCH": {
+    "en": "Email does not match with your social account.",
+    "al": ""
+  },
+  "SOCIAL_ID_DOES_NOT_MATCH": {
+    "en": "Social id does not match.",
+    "al": ""
+  },
+  "CATEGORY_TYPE_EMPTY": {
+    "en": "Please select category classification.",
+    "al": ""
+  },
+  "STATUS_EMPTY": {
+    "en": "Status is required.",
+    "al": ""
+  },
+  "ID_EMPTY": {
+    "en": "ID is required.",
+    "al": ""
+  },
+  "SUB_CATEGORY_ALREADY_EXIST": {
+    "en": "This subcategory already exists.",
+    "ar": ""
+  },
+  "SUB_CATEGORY_ADDED": {
+    "en": "Subcategory has been added successfully into the system.",
+    "ar": ""
+  },
+  "SUB_CATEGORY_UPDATED": {
+    "en": "Subcategory updated successfully.",
+    "ar": ""
+  },
+  "SUB_CATEGORY_STATUS_UPDATED": {
+    "en": "Subcategory status updated successfully.",
+    "ar": ""
+  },
+  "CATEGORY_EMPTY": {
+    "en": "Please select category.",
+    "ar": ""
+  },
+  "SUB_CATEGORY_EMPTY": {
+    "en": "Please select sub category.",
+    "ar": ""
+  },
+  "IMAGES_EMPTY": {
+    "en": "Please select images.",
+    "ar": ""
+  },
+  "IMAGES_TOO_MANY": {
+    "en": "Please select images less than or equal to 3.",
+    "ar": ""
+  },
+  "UNIT_EMPTY": {
+    "en": "Please enter unit.",
+    "ar": ""
+  },
+  "FIRST_NAME_EMPTY": {
+    "en": "Please enter first name.",
+    "ar": ""
+  },
+  "LAST_NAME_EMPTY": {
+    "en": "Please enter last name.",
+    "ar": ""
+  },
+  "COUNTRY_CODE_EMPTY": {
+    "en": "Please enter country code.",
+    "ar": ""
+  },
+  "MOBILE_EMPTY": {
+    "en": "Please enter mobile.",
+    "ar": ""
+  },
+  "COUNTRY_EMPTY": {
+    "en": "Please enter country.",
+    "ar": ""
+  },
+  "ZIP_CODE_EMPTY": {
+    "en": "Please enter zip code.",
+    "ar": ""
+  },
+  "ADMIN_COMMISSION_EMPTY": {
+    "en": "Please enter commission.",
+    "ar": ""
+  },
+  "ADDRESS_EMPTY": {
+    "en": "Please enter address.",
+    "ar": ""
+  },
+  "ADDRESS_ID_REQUIRED": {
+    "en": "Address ID is required.",
+    "ar": ""
+  },
+  "INVALID_ADDRESS_ID": {
+    "en": "Invalid address ID.",
+    "ar": ""
+  },
+  "MOBILE_EMAIL_VERIFIED": {
+    "en": "Mobile and email verified successfully",
+    "ar": ""
+  },
+  "OTP_SENT_EMAIL_MOBILE": {
+    "en": "OTP sent successfully to your mobile number and email.",
+    "ar": ""
+  },
+  "OTP_SENT_EMAIL": {
+    "en": "OTP sent successfully to your email.",
+    "ar": ""
+  },
+  "EMAIL_OTP_EXPIRED": {
+    "en": "Your email otp is expired.",
+    "ar": ""
+  },
+  "OTP_SENT_MOBILE": {
+    "en": "OTP sent successfully to your mobile.",
+    "ar": ""
+  },
+  "TYPE_NOT_EXITS": {
+    "en": "Type not exist.",
+    "ar": ""
+  },
+  "USER_EMAIL_NOT_FOUND": {
+    "en": "User email not found.",
+    "ar": ""
+  },
+  "USER_MOBILE_NOT_FOUND": {
+    "en": "User mobile number not found.",
+    "ar": ""
+  },
+  "MOBILE_NOT_FOUND": {
+    "en": "Mobile not found.",
+    "ar": ""
+  },
+  "USER_INVALID_LOGIN": {
+    "en": "User invalid login.",
+    "ar": ""
+  },
+  "ADDRESS_DELETED": {
+    "en": "Address deleted successfully.",
+    "ar": ""
+  },
+  "INVALID_OTP": {
+    "en": "Invalid OTP.",
+    "ar": ""
+  },
+  "OTP_VERIFIED_SUCCESS": {
+    "en": "OTP verified successfully.",
+    "ar": ""
+  },
+  "PASSWORD_MATCH_ERROR": {
+    "en": "Old password and confirm password can not be same.",
+    "ar": ""
+  },
+  "OTP_SEND_MOBILE_EMAIL": {
+    "en": "OTP send successfully to your mobile and email.",
+    "ar": ""
+  },
+  "EMAIL_USER_NOT_FOUND": {
+    "en": "Email not found. Please enter a valid email.",
+    "ar": ""
+  },
+  "RATING_SUCCESSFULLY": {
+    "en": "Rating successfully.",
+    "ar": ""
+  },
+  "ACCOUNT_DELETED": {
+    "en": "Account deleted successfully.",
+    "ar": ""
+  },
+  "ADDRESS_ADD_SUCCESS": {
+    "en": "Address added successfully.",
+    "ar": ""
+  },
+  "ADDRESS_UPDATE_SUCCESS": {
+    "en": "Address update successfully.",
+    "ar": ""
+  },
+  "ADDRESS_DELETED_SUCCESS": {
+    "en": "Address deleted successfully.",
+    "ar": ""
+  },
+  "ADDRESS_NOT_FOUND": {
+    "en": "Address not found.",
+    "ar": ""
+  },
+  "DEFAULT_ADDRESS_CHANGE_SUCCESS": {
+    "en": "Default address changed successfully.",
+    "ar": ""
+  },
+  "DEFAULT_ADDRESS_EMPTY": {
+    "en": "Default address empty.",
+    "ar": ""
+  },
+  "SAMPLE_FILE_DOWNLOAD_SUCCESS": {
+    "en": "Sample file downloaded successfully.",
+    "ar": ""
+  },
+  "INVALID_MOBILE_EMAIL_OTP": {
+    "en": "Invalid mobile and email OTP.",
+    "ar": ""
+  },
+  "PRODUCT_PRICES_UPDATED_SUCCESSFULLY": {
+    "en": "Product prices updated successfully.",
+    "ar": ""
+  },
+  "PRODUCT_NOT_ORDERED": {
+    "en": "You can review only those products which you have ordered.",
+    "ar": ""
+  },
+  "REVIEW_ALREADY_EXISTS": {
+    "en": "You have already reviewed this product.",
+    "ar": ""
+  },
+  "REVIEW_ADDED_SUCCESS": {
+    "en": "Review added successfully.",
+    "ar": ""
+  },
+  "REVIEW_INVALID": {
+    "en": "Review length should be 50-1000",
+    "ar": ""
+  },
+  "RATING_EMPTY": {
+    "en": "Rating is required",
+    "ar": ""
+  },
+  "RATING_INVALID": {
+    "en": "Rating should be between 1 and 5",
+    "ar": ""
+  },
+  "REVIEW_EMPTY": {
+    "en": "Review is required",
+    "ar": ""
+  },
+  "REVIEW_TIME_EXPIRED": {
+    "en": "You can review the product within 7 days of delivery.",
+    "ar": ""
+  },
+  "CSV_FILE_REMOVED": {
+    "en": "CSV file removed successfully.",
+    "ar": ""
+  },
+  "CUSTOMER_DISCOUNT_ADD_SUCCESS": {
+    "en": "Customer discount added successfully.",
+    "ar": ""
+  },
+  "CUSTOMER_DISCOUNT_DELETE_SUCCESS": {
+    "en": "Customer discount deleted successfully.",
+    "ar": ""
+  },
+  "CUSTOMER_COMMENT_REQUIRED": {
+    "en": "Customer comment is required.",
+    "ar": ""
+  },
+  "CATEGORY_ID_EMPTY": {
+    "en": "Please send category ID.",
+    "ar": ""
+  },
+  "PRODUCT_ID_EMPTY": {
+    "en": "Please send product ID.",
+    "ar": ""
+  },
+  "FAVORITE_SUCCESS": {
+    "en": "Product added to favorites.",
+    "ar": ""
+  },
+  "UNFAVORITE_SUCCESS": {
+    "en": "Product removed from favorites.",
+    "ar": ""
+  },
+  "USER_ADD_SUCCESS": {
+    "en": "User account created successfully.",
+    "ar": ""
+  },
+  "CATEGORY_SEQUENCE_UPDATED": {
+    "en": "Category sequence updated successfully.",
+    "ar": ""
+  },
+  "BANNER_SEQUENCE_UPDATED": {
+    "en": "Banner sequence updated successfully.",
+    "ar": ""
+  },
+  "FAQ_SEQUENCE_UPDATED": {
+    "en": "FAQ sequence updated successfully.",
+    "ar": ""
+  },
+  "CSV_FILE_UPLOAD_SUCCESS": {
+    "en": "CSV file uploaded successfully.",
+    "ar": ""
+  },
+  "OLD_PASSWORD_NOT_CREATED": {
+    "en": "Your password has not been created in the system. Please use the 'Forgot Password' option to create it.",
+    "ar": ""
+  },
+  "CURRENCY_ERROR_IN_CART": {
+    "en": "Only same currency products can be added to the cart.",
+    "ar": ""
+  },
+  "PRODUCT_ALREADY_IN_CART": {
+    "en": "This product has already been added to the cart.",
+    "ar": ""
+  },
+  "PRODUCT_ADD_TO_CART_SUCCESS": {
+    "en": "Product added to the cart successfully.",
+    "ar": ""
+  },
+  "RESOLUTION_TYPE_REQUIRED": {
+    "en": "Resolution type is required.",
+    "ar": ""
+  },
+  "QUANTITY_EMPTY": {
+    "en": "Please enter quantity.",
+    "ar": ""
+  },
+  "POST_CODE_EMPTY": {
+    "en": "Please send postcode.",
+    "ar": ""
+  },
+  "CURRENCY_EMPTY": {
+    "en": "Please send currency.",
+    "ar": ""
+  },
+  "START_DATE_EMPTY": {
+    "en": "Please send start date.",
+    "ar": ""
+  },
+  "END_DATE_EMPTY": {
+    "en": "Please send end date.",
+    "ar": ""
+  },
+  "START_TIME_EMPTY": {
+    "en": "Please send start time.",
+    "ar": ""
+  },
+  "END_TIME_EMPTY": {
+    "en": "Please send end time.",
+    "ar": ""
+  },
+  "DISCOUNT_EMPTY": {
+    "en": "Please send discount.",
+    "ar": ""
+  },
+  "VAT_EMPTY": {
+    "en": "Please send VAT.",
+    "ar": ""
+  },
+  "TOTAL_AMOUNT_EMPTY": {
+    "en": "Please send total amount.",
+    "ar": ""
+  },
+  "PRODUCT_HIRED_SUCCESS": {
+    "en": "Product hired successfully.",
+    "ar": ""
+  },
+  "EMAIL_TEMPLATE_UPDATE_SUCCESSFULLY": {
+    "en": "Email Template status updated successfully.",
+    "ar": ""
+  },
+  "TESTIMONIAL_CREATED": {
+    "en": "Testimonial created successfully.",
+    "ar": ""
+  },
+  "TESTIMONIAL_UPDATE": {
+    "en": "Testimonial updated successfully.",
+    "ar": ""
+  },
+  "TESTIMONIAL_DELETE": {
+    "en": "Testimonial delete successfully.",
+    "ar": ""
+  },
+  "TESTIMONIAL_STATUS_UPDATE": {
+    "en": "Testimonial status has been updated successfully.",
+    "ar": ""
+  },
+  "TESTIMONIAL_SEQUENCE_UPDATED": {
+    "en": "Testimonial sequence has been updated successfully.",
+    "ar": ""
+  },
+  "SUBSCRIPTION_DURATION": {
+    "en": "Invalid duration. Allowed values: 1 (monthly) or 12 (yearly).",
+    "ar": ""
+  },
+  "SUBSCRIPTION_TYPE": {
+    "en": "Invalid type. Allowed values: monthly or yearly",
+    "ar": ""
+  },
+  "SUBSCRIPTION_NOT_FOUND": {
+    "en": "Subscription not found",
+    "ar": ""
+  },
+  "SUBSCRIPTION_CREATED": {
+    "en": "Subscription created successfully.",
+    "ar": ""
+  },
+  "SUBSCRIPTION_UPDATED": {
+    "en": "Subscription updated successfully.",
+    "ar": ""
+  },
+  "SUBSCRIPTION_ALREADY_EXIST": {
+    "en": "Subscription already exist with this name.",
+    "ar": ""
+  },
+  "LIMIT_REACHED": {
+    "en": "Description limit reached.",
+    "ar": ""
+  },
+  "NAME_EMPTY": {
+    "en": "Name is required.",
+    "ar": ""
+  },
+  "NAME_LIMIT_REACHED": {
+    "en": "Name must not exceed 100 characters.",
+    "ar": ""
+  },
+  "DESCRIPTION_EMPTY": {
+    "en": "Description is required.",
+    "ar": ""
+  },
+  "DURATION_EMPTY": {
+    "en": "Duration is required.",
+    "ar": ""
+  },
+  "PRICE_EMPTY": {
+    "en": "Price is required.",
+    "ar": ""
+  },
+  "MONTHS_EMPTY": {
+    "en": "Number of months is required.",
+    "ar": ""
+  },
+  "CATEGORY_NAME_REQUIRED": {
+    "en": "Category name is required.",
+    "ar": ""
+  },
+  "INVALID_PARENT_ID": {
+    "en": "Invalid parent category ID.",
+    "ar": ""
+  },
+
+  "PARENT_CATEGORY_NOT_FOUND": {
+    "en": "Parent category not found.",
+    "ar": ""
+  },
+
+  "CATEGORY_ALREADY_EXISTS": {
+    "en": "Category already exists under this parent.",
+    "ar": ""
+  },
+
+  "CATEGORY_SLUG_EXISTS": {
+    "en": "Category slug already exists.",
+    "ar": ""
+  },
+
+  "CATEGORY_CREATED": {
+    "en": "Category created successfully.",
+    "ar": ""
+  },
+
+  "CATEGORY_NAME_EXISTS": {
+    "en": "Another category with the same name already exists.",
+    "ar": ""
+  },
+
+  "CANNOT_SET_DESCENDANT_AS_PARENT": {
+    "en": "You cannot set a descendant category as the parent.",
+    "ar": ""
+  },
+  "INVALID_CATEGORY_ID": {
+    "en": "Invalid category ID.",
+    "ar": ""
+  },
+
+  "CATEGORY_NOT_FOUND": {
+    "en": "Category not found.",
+    "ar": ""
+  },
+
+  "CATEGORY_HAS_SUBCATEGORIES": {
+    "en": "You cannot delete this category because it has subcategories.",
+    "ar": ""
+  },
+
+  "CATEGORY_DELETED": {
+    "en": "Category deleted successfully.",
+    "ar": ""
+  },
+
+  "CATEGORY_LIST_EMPTY": {
+    "en": "No categories found.",
+    "ar": ""
+  },
+
+  "PRODUCT_LIST_EMPTY": {
+    "en": "No products found in this category.",
+    "ar": ""
+  },
+
+  "CATEGORY_LIST": {
+    "en": "Category list fetched successfully.",
+    "ar": ""
+  },
+
+  "CATEGORY_DETAILS": {
+    "en": "Category details fetched successfully.",
+    "ar": ""
+  },
+
+  "CATEGORY_TREE": {
+    "en": "Category tree fetched successfully.",
+    "ar": ""
+  },
+  "UNAUTHORIZED_ACTION": {
+    "en": "You are not authorized to perform this action.",
+    "ar": ""
+  },
+  "NO_PERMISSION_TO_DELETE_CATEGORY": {
+    "en": "You don't have permission to delete this category.",
+    "ar": ""
+  },
+  "BRAND_NAME_REQUIRED": { "en": "Brand name is required.", "ar": "" },
+  "BRAND_ALREADY_EXISTS": { "en": "Brand already exists.", "ar": "" },
+  "BRAND_CREATED": { "en": "Brand created successfully.", "ar": "" },
+  "BRAND_NOT_FOUND": { "en": "Brand not found.", "ar": "" },
+  "BRAND_NAME_EXISTS": {
+    "en": "Another brand with this name already exists.",
+    "ar": ""
+  },
+  "BRAND_UPDATED": { "en": "Brand updated successfully.", "ar": "" },
+  "BRAND_DELETED": { "en": "Brand deleted successfully.", "ar": "" },
+  "BRAND_LIST": { "en": "Brand list fetched successfully.", "ar": "" },
+  "BRAND_DETAILS": { "en": "Brand details fetched successfully.", "ar": "" },
+  "INVALID_BRAND_ID": { "en": "Invalid brand ID.", "ar": "" },
+  "PRODUCT_NAME_REQUIRED": {},
+  "PRICE_REQUIRED": {
+    "en": "Price is required.",
+    "ar": ""
+  },
+  "INVALID_PRICE": {
+    "en": "Invalid price.",
+    "ar": ""
+  },
+  "STOCK_REQUIRED": {
+    "en": "Stock is required.",
+    "ar": ""
+  },
+  "INVALID_STOCK": {
+    "en": "Invalid stock.",
+    "ar": ""
+  },
+  "CATEGORY_ID_REQUIRED": {
+    "en": "Category ID is required.",
+    "ar": ""
+  },
+  "INVALID_PRODUCT_ID": {
+    "en": "Invalid product ID.",
+    "ar": ""
+  },
+  "PRODUCT_ID_REQUIRED": {
+    "en": "Product ID is required.",
+    "ar": ""
+  },
+  "STATUS_REQUIRED": {
+    "en": "Status is required.",
+    "ar": ""
+  },
+  "ATTRIBUTE_VALUE_REQUIRED": {
+    "en": "Attribute value is required.",
+    "ar": ""
+  },
+  "ATTRIBUTE_TYPE_REQUIRED": {
+    "en": "Attribute type is required.",
+    "ar": ""
+  },
+  "INVALID_ATTRIBUTE_TYPE": {
+    "en": "Invalid attribute type.",
+    "ar": ""
+  },
+  "ATTRIBUTE_ID_REQUIRED": {
+    "en": "Attribute ID is required.",
+    "ar": ""
+  },
+  "INVALID_ATTRIBUTE_ID": {
+    "en": "Invalid attribute ID.",
+    "ar": ""
+  },
+  "ATTRIBUTE_CREATED": {
+    "en": "Attribute created successfully.",
+    "ar": ""
+  },
+  "ATTRIBUTE_UPDATED": {
+    "en": "Attribute updated successfully.",
+    "ar": ""
+  },
+  "ATTRIBUTE_DELETED": {
+    "en": "Attribute deleted successfully.",
+    "ar": ""
+  },
+  "ATTRIBUTE_DETAILS": {
+    "en": "Attribute details fetched successfully.",
+    "ar": ""
+  },
+  "ATTRIBUTE_LIST": {
+    "en": "Attribute list fetched successfully.",
+    "ar": ""
+  },
+  "ATTRIBUTE_NOT_FOUND": {
+    "en": "Attribute not found.",
+    "ar": ""
+  },
+  "ATTRIBUTE_NAME_REQUIRED": {
+    "en": "Attribute name is required.",
+    "ar": ""
+  },
+  "ATTRIBUTE_ALREADY_EXISTS": {
+    "en": "Another attribute with this name already exists.",
+    "ar": ""
+  },
+  "ATTRIBUTE_STATUS_CHANGED": {
+    "en": "Attribute status changed successfully.",
+    "ar": ""
+  },
+  "INVALID_ATTRIBUTE_DATA": {
+    "en": "Invalid attribute data.",
+    "ar": ""
+  },
+  "ATTRIBUTE_IDS_REQUIRED": {
+    "en": "Attribute IDs are required.",
+    "ar": ""
+  },
+  "ATTRIBUTE_IDS_ARRAY_REQUIRED": {
+    "en": "Attribute IDs array is required.",
+    "ar": ""
+  },
+  "VARIANT_ID_REQUIRED": {
+    "en": "Variant ID is required.",
+    "ar": ""
+  },
+  "INVALID_VARIANT_ID": {
+    "en": "Invalid variant ID.",
+    "ar": ""
+  },
+  "VARIANT_NOT_FOUND": {
+    "en": "Variant not found.",
+    "ar": ""
+  },
+  "VARIANT_ALREADY_EXISTS": {
+    "en": "Variant already exists.",
+    "ar": ""
+  },
+  "VARIANT_CREATED": {
+    "en": "Variant created successfully.",
+    "ar": ""
+  },
+  "VARIANT_UPDATED": {
+    "en": "Variant updated successfully.",
+    "ar": ""
+  },
+  "VARIANT_DELETED": {
+    "en": "Variant deleted successfully.",
+    "ar": ""
+  },
+  "VARIANT_DETAILS": {
+    "en": "Variant details fetched successfully.",
+    "ar": ""
+  },
+  "VARIANT_LIST": {
+    "en": "Variant list fetched successfully.",
+    "ar": ""
+  },
+  "SKU_ALREADY_EXISTS": {
+    "en": "Another variant with this SKU already exists.",
+    "ar": ""
+  },
+  "VARIANT_STATUS_CHANGED": {
+    "en": "Variant status changed successfully.",
+    "ar": ""
+  },
+  "PRODUCT_NOT_FOUND": {
+    "en": "Product not found.",
+    "ar": ""
+  },
+  "SKU_REQUIRED": {
+    "en": "SKU is required.",
+    "ar": ""
+  },
+  "ATTRIBUTE_INACTIVE": {
+    "en": "Attribute is inactive.",
+    "ar": ""
+  },
+  "ATTRIBUTE_ALREADY_DELETED": {
+    "en": "This attribute has been deleted and cannot be modified.",
+    "ar": ""
+  },
+  "ATTRIBUTE_RESTORED": {
+    "en": "Attribute restored successfully.",
+    "ar": ""
+  },
+  "CATEGORY_RESTORED": {
+    "en": "Category restored successfully.",
+    "ar": ""
+  },
+  "CATEGORY_ALREADY_DELETED": {
+    "en": "This category has been deleted and cannot be modified.",
+    "ar": ""
+  },
+  "BRAND_ID_REQUIRED": {
+    "en": "Brand ID is required.",
+    "ar": ""
+  },
+  "VARIANT_RESTORED": {
+    "en": "Variant restored successfully.",
+    "ar": ""
+  },
+  "VARIANT_ALREADY_DELETED": {
+    "en": "This variant has been deleted and cannot be modified.",
+    "ar": ""
+  },
+  "PRODUCT_TITLE_REQUIRED": {
+    "en": "Product title is required.",
+    "ar": ""
+  },
+  "PRODUCT_DESCRIPTION_REQUIRED": {
+    "en": "Product description is required.",
+    "ar": ""
+  },
+  "CATEGORY_REQUIRED": {
+    "en": "Category is required.",
+    "ar": ""
+  },
+  "BRAND_REQUIRED": {
+    "en": "Brand is required.",
+    "ar": ""
+  },
+  "PRICE_MRP_REQUIRED": {
+    "en": "Both price and MRP are required.",
+    "ar": ""
+  },
+  "PRICE_MRP_NUMERIC": {
+    "en": "Price and MRP must be valid numbers.",
+    "ar": ""
+  },
+  "INVALID_PRICE_MRP": {
+    "en": "Price or MRP value is invalid.",
+    "ar": ""
+  },
+  "PRICE_GREATER_THAN_MRP": {
+    "en": "Price cannot be greater than MRP.",
+    "ar": ""
+  },
+  "ATTRIBUTES_INVALID": {
+    "en": "Attributes must be valid JSON.",
+    "ar": ""
+  },
+  "ATTRIBUTES_MUST_BE_ARRAY": {
+    "en": "Attributes must be an array.",
+    "ar": ""
+  },
+  "ATTRIBUTE_INVALID_ITEM": {
+    "en": "One or more attribute items are invalid.",
+    "ar": ""
+  },
+  "PRODUCT_CREATED": {
+    "en": "Product created successfully.",
+    "ar": ""
+  },
+  "PRODUCT_UPDATE_FAILED": {
+    "en": "Product update failed.",
+    "ar": ""
+  },
+  "PRODUCT_UPDATED": {
+    "en": "Product updated successfully.",
+    "ar": ""
+  },
+  "PRODUCT_DELETED": {
+    "en": "Product deleted successfully.",
+    "ar": ""
+  },
+  "PRODUCT_LIST": {
+    "en": "Product list fetched successfully.",
+    "ar": ""
+  },
+  "PRODUCT_DETAILS": {
+    "en": "Product details fetched successfully.",
+    "ar": ""
+  },
+  "INVALID_JSON_FORMAT": {
+    "en": "Invalid JSON format.",
+    "ar": ""
+  },
+  "ATTRIBUTES_REQUIRED": {
+    "en": "Attributes are required.",
+    "ar": ""
+  },
+  "INVALID_MRP": {
+    "en": "Invalid MRP value.",
+    "ar": ""
+  },
+  "INVALID_DIMENSION_OBJECT": {
+    "en": "Invalid demension object",
+    "ar": ""
+  },
+  "INVALID_DIMENSION_LENGTH": {
+    "en": "Invalid demension length",
+    "ar": ""
+  },
+  "INVALID_DIMENSION_WIDTH": {
+    "en": "Invalid demension weidth",
+    "ar": ""
+  },
+  "INVALID_DIMENSION_HEIGHT": {
+    "en": "Invalid demension height",
+    "ar": ""
+  },
+  "INVALID_COUNTRY_OF_ORIGIN": {
+    "en": "Invalid country of origin",
+    "ar": ""
+  },
+  "INVALID_HSN_CODE": {
+    "en": "Invalid HSN Code",
+    "ar": ""
+  },
+  "INVALID_GST_PERCENT": {
+    "en": "Invalid GST Percentage",
+    "ar": ""
+  },
+  "INVALID_PACKAGE_DIMENSION_OBJECT": {
+    "en": "Invalid package demension object",
+    "ar": ""
+  },
+  "REQUIRED_FIELDS_MISSING": {
+    "en": "Required fields are missing",
+    "ar": ""
+  },
+
+  "INVALID_BUSINESS_ADDRESS_JSON": {
+    "en": "Invalid business address JSON",
+    "ar": ""
+  },
+
+  "INVALID_CUSTOM_BUSINESS_JSON": {
+    "en": "Invalid custom business fields JSON",
+    "ar": ""
+  },
+
+  "INVALID_TAX_JSON": {
+    "en": "Invalid tax JSON",
+    "ar": ""
+  },
+
+  "INVALID_BANK_DETAILS_JSON": {
+    "en": "Invalid bank details JSON",
+    "ar": ""
+  },
+
+  "INVALID_METADATA_JSON": {
+    "en": "Invalid metadata JSON",
+    "ar": ""
+  },
+
+  "EMAIL_ALREADY_EXISTS": {
+    "en": "Email already exists",
+    "ar": ""
+  },
+
+  "ACCOUNT_RESTORED": {
+    "en": "Account restored successfully",
+    "ar": ""
+  },
+
+  "MERCHANT_REGISTERED": {
+    "en": "Merchant registered successfully",
+    "ar": ""
+  },
+  "MERCHANT_LIST": {
+    "en": "List fetched successfully."
+  },
+  "INVALID_VALIDATION_MIN": {
+    "en": "Invalid Minium value"
+  },
+  "INVALID_IDS": {
+    "en": "Invalid or empty product IDs list.",
+    "ar": ""
+  },
+  "INVALID_PRODUCT_ID_IN_LIST": {
+    "en": "One or more product IDs in the list are invalid.",
+    "ar": ""
+  },
+  "PRODUCTS_NOT_FOUND": {
+    "en": "No products found with the provided IDs.",
+    "ar": ""
+  },
+  "PRODUCT_OWNER_NOT_FOUND": {
+    "en": "The product's merchant was not found.",
+    "ar": ""
+  },
+  "PRODUCT_OWNER_NOT_ACTIVE": {
+    "en": "The product's merchant account is not active.",
+    "ar": ""
+  },
+  "PRODUCTS_BULK_APPROVED": {
+    "en": "Products approved successfully.",
+    "ar": ""
+  },
+
+  "INVALID_MERCHANT_ID": {
+    "en": "The merchant ID is invalid.",
+    "ar": ""
+  },
+  "MERCHANT_PRODUCT_LIST": {
+    "en": "Merchant product list retrieved successfully.",
+    "ar": ""
+  },
+
+  "PRODUCT_ALREADY_APPROVED": {
+    "en": "This product is already approved.",
+    "ar": ""
+  },
+
+  "PRODUCT_APPROVED": {
+    "en": "Product approved successfully.",
+    "ar": ""
+  },
+
+  "REJECTION_REASON_REQUIRED": {
+    "en": "Rejection reason is required.",
+    "ar": ""
+  },
+
+  "PRODUCT_REJECTED": {
+    "en": "Product rejected successfully.",
+    "ar": ""
+  },
+
+  "PRODUCT_STATUS_CHANGED": {
+    "en": "Product status updated successfully.",
+    "ar": ""
+  },
+  "INVALID_CREDENTIALS": {
+    "en": "Invalid credentials.",
+    "ar": ""
+  },
+  "MERCHANT_NOT_FOUND": {
+    "en": "Merchant not found.",
+    "ar": ""
+  },
+  "MERCHANT_NOT_APPROVED": {
+    "en": "Merchant is not approved.",
+    "ar": ""
+  },
+  "MERCHANT_REJECTED": {
+    "en": "Merchant is rejected.",
+    "ar": ""
+  },
+  "PROFILE_NOT_FOUND": {
+    "en": "Profile not found.",
+    "ar": ""
+  },
+  "INVALID_WAREHOUSE_JSON": {
+    "en": "Invalid warehouse addresses JSON.",
+    "ar": ""
+  },
+  "INVALID_PICKUP_JSON": {
+    "en": "Invalid pickup addresses JSON.",
+    "ar": ""
+  },
+  "INVALID_RETURN_JSON": {
+    "en": "Invalid return addresses JSON.",
+    "ar": ""
+  },
+  "INVALID_BANK_JSON": {
+    "en": "Invalid bank JSON.",
+    "ar": ""
+  },
+  "INVALID_CUSTOM_FIELDS_JSON": {
+    "en": "Invalid custom business fields JSON.",
+    "ar": ""
+  },
+  "INVALID_STORE_JSON": {
+    "en": "Invalid store JSON.",
+    "ar": ""
+  },
+  "PROFILE_UPDATE_FAILED": {
+    "en": "Failed to update profile.",
+    "ar": ""
+  },
+  "PROFILE_UPDATED": {
+    "en": "Profile updated successfully.",
+    "ar": ""
+  },
+  "EMAIL_NOT_FOUND": {
+    "en": "Email not found.",
+    "ar": ""
+  },
+  "INVALID_RESET_LINK": {
+    "en": "Invalid reset link.",
+    "ar": ""
+  },
+  "_UPDATSTATUSED": {
+    "en": "Status updated successfully.",
+    "ar": ""
+  },
+  "ACTIVE_ORDERS_FOUND": {
+    "en": "Active orders found.",
+    "ar": ""
+  },
+  "PENDING_PAYOUTS_FOUND": {
+    "en": "Pending payouts found.",
+    "ar": ""
+  },
+  "MERCHANT_DELETED": {
+    "en": "Merchant deleted successfully.",
+    "ar": ""
+  },
+  "MERCHANT_NOT_FOUND_OR_NOT_DELETED": {
+    "en": "Merchant not found or not deleted.",
+    "ar": ""
+  },
+  "MERCHANT_RESTORED": {
+    "en": "Merchant restored successfully.",
+    "ar": ""
+  },
+  "NO_FILES_UPLOADED": {
+    "en": "No files uploaded.",
+    "ar": ""
+  },
+  "KYC_UPLOADED": {
+    "en": "KYC documents uploaded successfully.",
+    "ar": ""
+  },
+  "INVALID_QUANTITY": {
+    "en": "Invalid quantity.",
+    "ar": ""
+  },
+  "INVALID_WAREHOUSE_ID": {
+    "en": "Invalid warehouse ID.",
+    "ar": ""
+  },
+  "INVALID_OPERATION": {
+    "en": "Invalid operation.",
+    "ar": ""
+  },
+  "STOCK_UPDATED": {
+    "en": "Stock updated successfully.",
+    "ar": ""
+  },
+  "INVALID_INPUT": {
+    "en": "Invalid input.",
+    "ar": ""
+  },
+  "INVALID_VARIANT_ID_IN_LIST": {
+    "en": "Invalid variant ID in list.",
+    "ar": ""
+  },
+  "MISSING_VARIANT_IDENTIFIER": {
+    "en": "Missing variant identifier.",
+    "ar": ""
+  },
+  "VARIANT_NOT_FOUND_IN_LIST": {
+    "en": "Variant not found in list.",
+    "ar": ""
+  },
+  "BULK_STOCK_UPDATED": {
+    "en": "Bulk stock update completed.",
+    "ar": ""
+  },
+  "INVALID_RESERVE_PARAMS": {
+    "en": "Invalid parameters for reserving stock.",
+    "ar": ""
+  },
+  "INSUFFICIENT_WAREHOUSE_STOCK": {
+    "en": "Insufficient warehouse stock.",
+    "ar": ""
+  },
+  "INSUFFICIENT_STOCK": {
+    "en": "Insufficient stock available.",
+    "ar": ""
+  },
+  "STOCK_RESERVED": {
+    "en": "Stock reserved successfully.",
+    "ar": ""
+  },
+  "INVALID_RELEASE_PARAMS": {
+    "en": "Invalid parameters for releasing stock.",
+    "ar": ""
+  },
+  "WAREHOUSE_ENTRY_NOT_FOUND": {
+    "en": "Warehouse stock entry not found.",
+    "ar": ""
+  },
+  "STOCK_RELEASED": {
+    "en": "Stock released successfully.",
+    "ar": ""
+  },
+  "INVALID_CONFIRM_PARAMS": {
+    "en": "Invalid parameters for confirming stock.",
+    "ar": ""
+  },
+  "STOCK_CONFIRMED": {
+    "en": "Stock confirmation completed.",
+    "ar": ""
+  },
+  "STOCK_LOG": {
+    "en": "Stock log retrieved.",
+    "ar": ""
+  },
+  "LOW_STOCK_LIST": {
+    "en": "Low stock list retrieved.",
+    "ar": ""
+  },
+  "WAREHOUSE_MODULE_NOT_AVAILABLE": {
+    "en": "Warehouse module is not available.",
+    "ar": ""
+  },
+  "INVALID_WAREHOUSE_IDS": {
+    "en": "Invalid warehouse IDs.",
+    "ar": ""
+  },
+  "WAREHOUSE_TRANSFER_SUCCESS": {
+    "en": "Warehouse stock transfer successful.",
+    "ar": ""
+  },
+  "WAREHOUSE_NAME_REQUIRED": {
+    "en": "Warehouse name is required.",
+    "ar": ""
+  },
+  "WAREHOUSE_CREATED": {
+    "en": "Warehouse created successfully.",
+    "ar": ""
+  },
+  "WAREHOUSE_LIST": {
+    "en": "Warehouse list fetched successfully.",
+    "ar": ""
+  },
+  "WAREHOUSE_NOT_FOUND": {
+    "en": "Warehouse not found.",
+    "ar": ""
+  },
+  "WAREHOUSE_UPDATED": {
+    "en": "Warehouse updated successfully.",
+    "ar": ""
+  },
+  "WAREHOUSE_DELETED": {
+    "en": "Warehouse deleted successfully.",
+    "ar": ""
+  },
+  "WAREHOUSE_RESTORED": {
+    "en": "Warehouse restored successfully.",
+    "ar": ""
+  },
+  "WAREHOUSE_STOCK_UPDATED": {
+    "en": "Warehouse stock updated successfully.",
+    "ar": ""
+  },
+  "WAREHOUSE_STOCK_LIST": {
+    "en": "Warehouse stock list fetched successfully.",
+    "ar": ""
+  },
+  "CANNOT_DELETE_WAREHOUSE_STOCK_PRESENT": {
+    "en": "Cannot delete warehouse because stock is present.",
+    "ar": ""
+  },
+  "WAREHOUSE_NAME_INVALID": {
+    "en": "Invalid warehouse name.",
+    "ar": ""
+  },
+  "WAREHOUSE_ADDRESS_REQUIRED": {
+    "en": "Warehouse address is required.",
+    "ar": ""
+  },
+  "WAREHOUSE_ADDRESS_INVALID": {
+    "en": "Invalid warehouse address.",
+    "ar": ""
+  },
+  "CITY_REQUIRED": {
+    "en": "City is required.",
+    "ar": ""
+  },
+  "CITY_INVALID": {
+    "en": "Invalid city.",
+    "ar": ""
+  },
+  "STATE_REQUIRED": {
+    "en": "State is required.",
+    "ar": ""
+  },
+  "STATE_INVALID": {
+    "en": "Invalid state.",
+    "ar": ""
+  },
+  "COUNTRY_INVALID": {
+    "en": "Invalid country.",
+    "ar": ""
+  },
+  "PINCODE_REQUIRED": {
+    "en": "Pincode is required.",
+    "ar": ""
+  },
+  "PINCODE_INVALID": {
+    "en": "Invalid pincode.",
+    "ar": ""
+  },
+  "MANAGER_NAME_INVALID": {
+    "en": "Invalid manager name.",
+    "ar": ""
+  },
+  "MANAGER_PHONE_INVALID": {
+    "en": "Invalid manager phone number.",
+    "ar": ""
+  },
+  "DEFAULT_FLAG_INVALID": {
+    "en": "Invalid default flag value.",
+    "ar": ""
+  },
+  "LATITUDE_EMPTY": {
+    "en": "Latitude is required.",
+    "ar": ""
+  },
+  "LONGITUDE_EMPTY": {
+    "en": "Longitude is required.",
+    "ar": ""
+  },
+  "INVALID_LATITUDE": {
+    "en": "Invalid latitude value.",
+    "ar": ""
+  },
+  "INVALID_LONGITUDE": {
+    "en": "Invalid longitude value.",
+    "ar": ""
+  },
+  "HOW_TO_REACH_EMPTY": {
+    "en": "How to reach is required.",
+    "ar": ""
+  },
+  "FLOOR_EMPTY": {
+    "en": "Floor is required.",
+    "ar": ""
+  },
+  "ADDRESS_TYPE_EMPTY": {
+    "en": "Address type is required.",
+    "ar": ""
+  },
+  "AREA_EMPTY": {
+    "en": "Area is required.",
+    "ar": ""
+  },
+  "INVALID_KEYWORD": {
+    "en": "Invalid keyword.",
+    "ar": ""
+  },
+  "INVALID_START_DATE": {
+    "en": "Invalid start date.",
+    "ar": ""
+  },
+  "INVALID_END_DATE": {
+    "en": "Invalid end date.",
+    "ar": ""
+  },
+  "INVALID_PAGE": {
+    "en": "Invalid page number.",
+    "ar": ""
+  },
+  "INVALID_PAGE_SIZE": {
+    "en": "Invalid page size.",
+    "ar": ""
+  },
+  "WAREHOUSE_ID_REQUIRED": {
+    "en": "Warehouse ID is required.",
+    "ar": ""
+  },
+  "OPERATION_REQUIRED": {
+    "en": "Operation type is required.",
+    "ar": ""
+  },
+  "QUANTITY_REQUIRED": {
+    "en": "Quantity is required.",
+    "ar": ""
+  },
+  "QUANTITY_MUST_BE_POSITIVE": {
+    "en": "Quantity must be a positive number.",
+    "ar": ""
+  },
+  "BRAND_LIST_FETCHED": {
+    "en": "Brand list fetch successfully",
+    "ar": ""
+  },
+  "CATEGORY_LIST_FETCHED": {
+    "en": "Category list fetched successfully.",
+    "ar": ""
+  },
+  "ATTRIBUTE_LIST_FETCHED": {
+    "en": "Attribute fetch successfully.",
+    "ar": ""
+  },
+  "INVALID_IDS_ARRAY": {
+    "en": "The ids field must be a non-empty array.",
+    "ar": ""
+  },
+  "VARIANT_ALREADY_APPROVED": {
+    "en": "Variant is already approved.",
+    "ar": ""
+  },
+  "PARENT_PRODUCT_NOT_FOUND": {
+    "en": "Parent product not found.",
+    "ar": ""
+  },
+  "VARIANT_OWNER_NOT_FOUND": {
+    "en": "The owner (merchant) of this variant was not found.",
+    "ar": ""
+  },
+  "VARIANT_OWNER_NOT_ACTIVE": {
+    "en": "The owner (merchant) of this variant is not active.",
+    "ar": ""
+  },
+  "VARIANT_SKU_REQUIRED": {
+    "en": "SKU is required for this variant.",
+    "ar": ""
+  },
+  "VARIANT_APPROVED": {
+    "en": "Variant approved successfully.",
+    "ar": ""
+  },
+  "VARIANT_REJECTED": {
+    "en": "Variant rejected successfully.",
+    "ar": ""
+  },
+  "VARIANTS_NOT_FOUND": {
+    "en": "No variants found.",
+    "ar": ""
+  },
+  "VARIANT_IMAGES_REQUIRED": {
+    "en": "At least one image is required for this variant.",
+    "ar": ""
+  },
+  "VARIANT_PRICE_REQUIRED": {
+    "en": "A valid price is required for this variant.",
+    "ar": ""
+  },
+  "VARIANTS_BULK_APPROVED": {
+    "en": "Variants have been approved successfully.",
+    "ar": ""
+  },
+  "LEAD_ADDED_SUCCESS": {
+    "en": "Lead added successfully.",
+    "ar": ""
+  },
+  "COUPON_NOT_FOUND": {
+    "en": "Coupon not found.",
+    "al": ""
+  },
+  "COUPON_INACTIVE": {
+    "en": "Coupon is inactive.",
+    "al": ""
+  },
+  "COUPON_NOT_STARTED": {
+    "en": "Coupon has not started yet.",
+    "al": ""
+  },
+  "COUPON_EXPIRED": {
+    "en": "Coupon has expired.",
+    "al": ""
+  },
+  "MIN_ORDER_VALUE_NOT_MET": {
+    "en": "Minimum order value not met.",
+    "al": ""
+  },
+  "COUPON_NOT_APPLICABLE": {
+    "en": "Coupon is not applicable.",
+    "al": ""
+  },
+  "COUPON_NOT_APPLICABLE_TO_MERCHANT": {
+    "en": "Coupon is not applicable to this merchant.",
+    "al": ""
+  },
+  "NO_ELIGIBLE_ITEMS_FOR_COUPON": {
+    "en": "No eligible items for this coupon.",
+    "al": ""
+  },
+  "COUPON_CODE_REQUIRED": {
+    "en": "Coupon code is required.",
+    "al": ""
+  },
+  "COUPON_USAGE_LIMIT_REACHED": {
+    "en": "Coupon usage limit reached.",
+    "al": ""
+  },
+  "COUPON_PER_USER_LIMIT_REACHED": {
+    "en": "Coupon per-user limit reached.",
+    "al": ""
+  },
+  "COUPON_APPLIED": {
+    "en": "Coupon applied successfully.",
+    "al": ""
+  },
+  "COUPON_CODE_OR_TYPE_REQUIRED": {
+    "en": "Coupon code or type is required.",
+    "al": ""
+  },
+  "COUPON_CODE_ALREADY_EXISTS": {
+    "en": "Coupon code already exists.",
+    "al": ""
+  },
+  "COUPON_CREATED": {
+    "en": "Coupon created successfully.",
+    "al": ""
+  },
+  "INVALID_COUPON_ID": {
+    "en": "Invalid coupon ID.",
+    "al": ""
+  },
+  "COUPON_UPDATED": {
+    "en": "Coupon updated successfully.",
+    "al": ""
+  },
+  "COUPON_LIST": {
+    "en": "Coupon list retrieved successfully.",
+    "al": ""
+  },
+  "COUPON_DETAILS": {
+    "en": "Coupon details retrieved successfully.",
+    "al": ""
+  },
+  "COUPON_DELETED": {
+    "en": "Coupon deleted successfully.",
+    "al": ""
+  },
+  "COUPON_NOT_FOUND_OR_NOT_DELETED": {
+    "en": "Coupon not found or not deleted.",
+    "al": ""
+  },
+  "COUPON_RESTORED": {
+    "en": "Coupon restored successfully.",
+    "al": ""
+  },
+  "COUPON_STATUS_CHANGED": {
+    "en": "Coupon status changed successfully.",
+    "al": ""
+  },
+  "COUPON_NOT_INACTIVE": {
+    "en": "Coupon is inactive.",
+    "al": ""
+  },
+  "SOMETHING_WENT_WRONG": {
+    "en": "Something went wrong. Please try again later.",
+    "ar": ""
+  },
+  "LOGIN_REQUIRED": {
+    "en": "Please login to continue.",
+    "ar": ""
+  },
+
+  "INVALID_VARIANT": {
+    "en": "Selected variant is not valid.",
+    "ar": ""
+  },
+
+  "OUT_OF_STOCK": {
+    "en": "The selected product is out of stock.",
+    "ar": ""
+  },
+
+  "CART_UPDATED": {
+    "en": "Cart updated successfully.",
+    "ar": ""
+  },
+
+  "CART_FETCHED": {
+    "en": "Cart fetched successfully.",
+    "ar": ""
+  },
+
+  "CART_EMPTY": {
+    "en": "Your cart is empty.",
+    "ar": ""
+  },
+
+  "ITEM_NOT_FOUND": {
+    "en": "Item not found in cart.",
+    "ar": ""
+  },
+
+  "ITEM_REMOVED": {
+    "en": "Item removed from cart.",
+    "ar": ""
+  },
+  "WISHLIST_FETCHED": { "en": "Wishlist fetched successfully." },
+  "ALREADY_IN_WISHLIST": { "en": "Item already added to wishlist." },
+  "WISHLIST_UPDATED": { "en": "Wishlist updated successfully." },
+  "ITEM_REMOVED_FROM_WISHLIST": { "en": "Item removed from wishlist." },
+  "WISHLIST_EMPTY": { "en": "Wishlist is empty." },
+
+  "ORDERS_FETCHED": {
+    "en": "Orders fetched successfully.",
+    "ar": ""
+  },
+
+  "ORDER_FETCHED": {
+    "en": "Order details fetched successfully.",
+    "ar": ""
+  },
+
+  "GET_DATA": {
+    "en": "Data fetched successfully.",
+    "ar": ""
+  },
+
+  "STATUS_UPDATED": {
+    "en": "Order status updated successfully.",
+    "ar": ""
+  },
+
+  "INVALID_STATUS_TRANSITION": {
+    "en": "You cannot move order from this status to the requested status.",
+    "ar": ""
+  },
+  "CANCELLED": {
+    "en": "Order has been cancelled.",
+    "ar": ""
+  },
+
+  "CANCEL_CODE_REQUIRED": {
+    "en": "Cancel code is required.",
+    "ar": ""
+  },
+
+  "CANCELLATION_REQUESTED": {
+    "en": "Cancellation requested.",
+    "ar": ""
+  },
+
+  "CANCEL_COMMENT_INVALID": {
+    "en": "Cancel comment should be 10 - 300 letters long.",
+    "ar": ""
+  },
+
+  "PACKED": {
+    "en": "Order marked as packed.",
+    "ar": ""
+  },
+
+  "READY_TO_SHIP": {
+    "en": "Order is ready to ship.",
+    "ar": ""
+  },
+  "ORDER_CREATED": {
+    "en": "order created sussfully."
+  },
+
+  "SHIPPED": {
+    "en": "Order has been shipped.",
+    "ar": ""
+  },
+
+  "OUT_FOR_DELIVERY": {
+    "en": "Order is out for delivery.",
+    "ar": ""
+  },
+
+  "DELIVERED": {
+    "en": "Order delivered successfully.",
+    "ar": ""
+  },
+
+  "CANCELLATION_NOT_ALLOWED": {
+    "en": "Cancellation is not allowed.",
+    "ar": ""
+  },
+
+  "INVALID_RETURN_ID": {
+    "en": "Invalid return ID.",
+    "ar": ""
+  },
+
+  "RETURN_REQUESTED": {
+    "en": "Return request submitted.",
+    "ar": ""
+  },
+
+  "RETURN_CODE_REQUIRED": {
+    "en": "Return code is required.",
+    "ar": ""
+  },
+
+  "RETURN_TYPE_REQUIRED": {
+    "en": "Return type is required.",
+    "ar": ""
+  },
+
+  "RETURN_EXISTS": {
+    "en": "Return request already exists for this order.",
+    "ar": ""
+  },
+
+  "RETURNED": {
+    "en": "Order returned successfully.",
+    "ar": ""
+  },
+
+  "RETURN_STATUS_REQUIRED": {
+    "en": "Return status is required.",
+    "ar": ""
+  },
+
+  "RETURN_REQUEST_TIME_EXPIRED": {
+    "en": "Return request time period has expired.",
+    "ar": ""
+  },
+
+  "REFUND_NOT_ALLOWED": {
+    "en": "Refund is not allowed",
+    "ar": ""
+  },
+
+  "REPLACEMENT_NOT_ALLOWED": {
+    "en": "Replacement is not allowed",
+    "ar": ""
+  },
+
+  "RTO_INITIATED": {
+    "en": "RTO initiated.",
+    "ar": ""
+  },
+
+  "RTO_DELIVERED": {
+    "en": "RTO delivered back to warehouse.",
+    "ar": ""
+  },
+
+  "NO_PERMISSION": {
+    "en": "You are not authorized to manage this order.",
+    "ar": ""
+  },
+
+  "WAREHOUSE_STOCK_NOT_FOUND": {
+    "en": "Warehouse stock not found for this item.",
+    "ar": ""
+  },
+
+  "STOCK_DEDUCTION_FAILED": {
+    "en": "Unable to deduct stock for this order.",
+    "ar": ""
+  },
+
+  "STOCK_RETURN_FAILED": {
+    "en": "Unable to return stock for this order.",
+    "ar": ""
+  },
+  "WAREHOUSE_DETAILS": {
+    "en": "Warehouse details fetched successfully.",
+    "ar": ""
+  },
+
+  "WAREHOUSE_STATUS_UPDATED": {
+    "en": "Warehouse status updated successfully.",
+    "ar": ""
+  },
+
+  "CANNOT_DEACTIVATE_WAREHOUSE_WITH_STOCK": {
+    "en": "Warehouse cannot be deactivated because stock is available.",
+    "ar": ""
+  },
+  "WALLET_SUMMARY_FETCHED": {
+    "en": "Wallet summary fetched successfully.",
+    "ar": ""
+  },
+  "WALLET_TRANSACTIONS_FETCHED": {
+    "en": "Wallet transaction history retrieved.",
+    "ar": ""
+  },
+  "WALLET_BALANCE_UPDATED": {
+    "en": "Wallet balance updated.",
+    "ar": ""
+  },
+  "INVALID_WALLET_TYPE": {
+    "en": "Invalid wallet adjustment type.",
+    "ar": ""
+  },
+  "WALLET_AMOUNT_REQUIRED": {
+    "en": "Valid amount is required.",
+    "ar": ""
+  },
+  "CART_CLEARED": {
+    "en": "Your cart has been cleared successfully."
+  },
+
+  "WALLET_FETCHED": {
+    "en": "Wallet details fetched successfully.",
+    "ar": ""
+  },
+
+  "WALLET_CREDITED": {
+    "en": "Amount credited to wallet successfully.",
+    "ar": ""
+  },
+
+  "WALLET_DEBITED": {
+    "en": "Amount debited from wallet successfully.",
+    "ar": ""
+  },
+
+  "PAYOUT_REQUEST_CREATED": {
+    "en": "Payout request submitted successfully.",
+    "ar": ""
+  },
+
+  "INSUFFICIENT_BALANCE": {
+    "en": "Insufficient wallet balance.",
+    "ar": ""
+  },
+
+  "INVALID_AMOUNT": {
+    "en": "Invalid amount provided.",
+    "ar": ""
+  },
+
+  "ORDER_CREDIT_PENDING": {
+    "en": "Order amount moved to pending balance.",
+    "ar": ""
+  },
+
+  "ORDER_CREDIT_AVAILABLE": {
+    "en": "Order amount moved to available balance.",
+    "ar": ""
+  },
+
+  "REFUND_DEDUCTED": {
+    "en": "Refund amount deducted from merchant wallet.",
+    "ar": ""
+  },
+
+  "WALLET_NOT_FOUND": {
+    "en": "Merchant wallet not found.",
+    "ar": ""
+  },
+
+  "PAYOUT_FAILED": {
+    "en": "Payout failed. Amount has been returned to wallet.",
+    "ar": ""
+  },
+
+  "PAYOUT_SUCCESS": {
+    "en": "Payout completed successfully.",
+    "ar": ""
+  },
+
+  "PENDING_BALANCE_INSUFFICIENT": {
+    "en": "Insufficient pending balance.",
+    "ar": ""
+  },
+
+  "WALLET_LEDGER_FETCHED": {
+    "en": "Wallet ledger fetched successfully.",
+    "ar": ""
+  },
+
+  "SETTLEMENT_COMPLETED": {
+    "en": "Settlement completed successfully.",
+    "ar": ""
+  },
+
+  "SETTLEMENT_ALREADY_RELEASED": {
+    "en": "This order’s settlement is already released.",
+    "ar": ""
+  },
+
+  "INVALID_ORDER_ID": {
+    "en": "Invalid order ID.",
+    "ar": ""
+  },
+
+  "ORDER_NOT_FOUND": {
+    "en": "Order not found.",
+    "ar": ""
+  },
+
+  "ORDER_ID_REQUIRED": {
+    "en": "Order Id is required",
+    "ar": ""
+  },
+
+  "INVALID_REQUEST": {
+    "en": "Invalid request parameters.",
+    "ar": ""
+  },
+
+  "AMOUNT_REQUIRED": {
+    "en": "Amount is required.",
+    "ar": ""
+  },
+
+  "NEGATIVE_BALANCE_WARNING": {
+    "en": "Warning: merchant wallet is in negative balance.",
+    "ar": ""
+  },
+
+  "WITHDRAW_REQUESTED": {
+    "en": "Withdrawal request placed successfully.",
+    "ar": ""
+  },
+
+  "MINIMUM_PAYOUT_AMOUNT": {
+    "en": "Payout amount must be greater than the minimum allowed value.",
+    "ar": ""
+  },
+
+  "MAXIMUM_PAYOUT_LIMIT_EXCEEDED": {
+    "en": "You have exceeded the daily payout limit.",
+    "ar": ""
+  },
+
+  "WALLET_HISTORY_EMPTY": {
+    "en": "No wallet transactions found.",
+    "ar": ""
+  },
+
+  "MERCHANT_ID_REQUIRED": {
+    "en": "Merchant ID is required.",
+    "ar": ""
+  },
+  "PRODUCT_NOT_AVAILABLE": {
+    "en": "Product stock not available",
+    "ar": ""
+  },
+  "SUPPORT_NOT_FOUND": {
+    "en": "Support not found.",
+    "ar": ""
+  },
+  "SUPPORT_ID_REQUIRED": {
+    "en": "Support Id is required.",
+    "ar": ""
+  },
+  "SUPPORT_STATUS_UPDATED": {
+    "en": "Support status has been updated.",
+    "ar": ""
+  },
+  "INVALID_CAPTURE_PARAMS": {
+    "en": "Invalid capture parameters provided.",
+    "ar": "تم توفير معلمات غير صالحة لعملية التحصيل."
+  },
+  "PAYMENT_INTENT_NOT_FOUND": {
+    "en": "Payment intent not found.",
+    "ar": "لم يتم العثور على نية الدفع."
+  },
+  "STRIPE_CAPTURE_FAILED": {
+    "en": "Failed to capture payment via Stripe.",
+    "ar": "فشل تحصيل الدفع عبر Stripe."
+  },
+  "PAYMENT_CAPTURED": {
+    "en": "Payment captured successfully.",
+    "ar": "تم تحصيل الدفع بنجاح."
+  },
+  "RETURN_NOT_FOUND": {
+    "en": "Return request not found.",
+    "ar": "لم يتم العثور على طلب الإرجاع."
+  },
+  "RETURN_COMMENT_INVALID": {
+    "en": "Return comment should be 20 - 1000 letters long.",
+    "ar": ""
+  },
+  "CHARGE_NOT_FOUND": {
+    "en": "Charge information not found.",
+    "ar": "لم يتم العثور على معلومات الخصم."
+  },
+  "INVALID_REFUND_AMOUNT": {
+    "en": "Invalid refund amount.",
+    "ar": "مبلغ الاسترداد غير صالح."
+  },
+  "STRIPE_REFUND_FAILED": {
+    "en": "Stripe refund failed.",
+    "ar": "فشل استرداد المبلغ عبر Stripe."
+  },
+  "REFUND_COMPLETED": {
+    "en": "Refund completed successfully.",
+    "ar": "تم إكمال عملية الاسترداد بنجاح."
+  },
+  "LIST_FETCHED_SUCCESSFULLY": {
+    "en": "List fetched successfully.",
+    "ar": "تم جلب القائمة بنجاح."
+  },
+  "WALLET_DETAIL_FETCHED": {
+    "en": "Wallet details fetched successfully.",
+    "ar": "تم جلب تفاصيل المحفظة بنجاح."
+  },
+  "NO_ACTIVE_COMMISSION": {
+    "en": "No active platform commission configuration found.",
+    "ar": "لم يتم العثور على إعداد عمولة نشط للمنصة."
+  },
+
+  "COMMISSION_CREATED_SUCCESSFULLY": {
+    "en": "Platform commission configuration created successfully.",
+    "ar": "تم إنشاء إعداد عمولة المنصة بنجاح."
+  },
+
+  "COMMISSION_CREATED": {
+    "en": "platfrom commission created"
+  },
+
+  "COMMISSION_HISTORY_FETCHED": {
+    "en": "Commission history fetched successfully.",
+    "ar": "تم جلب سجل العمولات بنجاح."
+  },
+
+  "ACTIVE_COMMISSION_FETCHED": {
+    "en": "Active commission configuration fetched successfully.",
+    "ar": "تم جلب إعداد العمولة النشط بنجاح."
+  },
+  "NO_ITEMS_PENDING_QC": {
+    "en": "No items are pending quality check.",
+    "ar": "لا توجد عناصر بانتظار فحص الجودة."
+  },
+  "SETTLEMENT_LIST_FETCHED": {
+    "en": "Settlements fetched successfully.",
+    "ar": "تم جلب التسويات بنجاح."
+  },
+
+  "SETTLEMENT_DETAILS_FETCHED": {
+    "en": "Settlement details fetched successfully.",
+    "ar": "تم جلب تفاصيل التسوية بنجاح."
+  },
+
+  "SETTLEMENT_NOT_FOUND": {
+    "en": "Settlement not found.",
+    "ar": "لم يتم العثور على التسوية."
+  },
+
+  "NO_SETTLEMENTS_FOUND": {
+    "en": "No settlements found for the selected criteria.",
+    "ar": "لا توجد تسويات مطابقة لمعايير البحث."
+  },
+
+  "SETTLEMENT_CSV_EXPORTED": {
+    "en": "Settlement report exported successfully.",
+    "ar": "تم تصدير تقرير التسويات بنجاح."
+  },
+  "PRODUCT_OR_VARIANT_REQUIRED": {
+    "en": "Product ID or Variant ID is required.",
+    "ar": "يجب توفير معرّف المنتج أو معرّف الخيار."
+  },
+
+  "WAREHOUSE_OUT_OF_STOCK": {
+    "en": "Warehouse is out of stock.",
+    "ar": "المستودع نفد من المخزون."
+  },
+
+  "WAREHOUSE_DECREASE_LIMIT_EXCEEDED": {
+    "en": "Requested quantity exceeds available stock.",
+    "ar": "الكمية المطلوبة تتجاوز المخزون المتاح."
+  },
+
+  "VARIANT_REQUIRED_FOR_PRODUCT": {
+    "en": "Variant is required for this product.",
+    "ar": "هذا المنتج يتطلب تحديد خيار."
+  },
+
+  "PRODUCT_NOT_FOUND_IN_LIST": {
+    "en": "Product not found in list.",
+    "ar": "لم يتم العثور على المنتج في القائمة."
+  },
+
+  "PRODUCT_VARIANT_REQUIRED": {
+    "en": "Variant is required for this product.",
+    "ar": "يجب تحديد خيار لهذا المنتج."
+  },
+
+  "INVALID_QTY": {
+    "en": "Invalid quantity.",
+    "ar": "الكمية غير صالحة."
+  },
+
+  "SOURCE_WAREHOUSE_ENTRY_NOT_FOUND": {
+    "en": "Source warehouse entry not found.",
+    "ar": "لم يتم العثور على مستودع المصدر."
+  },
+
+  "ITEM_CANNOT_BE_CANCELLED_AT_THIS_STAGE": {
+    "en": "Item cannot be cancelled at this stage.",
+    "ar": "لا يمكن إلغاء العنصر في هذه المرحلة."
+  },
+  "INVALID_PAYOUT_AMOUNT": {
+    "en": "Invalid payout amount.",
+    "ar": "مبلغ السحب غير صالح."
+  },
+
+  "MERCHANT_WALLET_NOT_FOUND": {
+    "en": "Merchant wallet not found.",
+    "ar": "لم يتم العثور على محفظة التاجر."
+  },
+
+  "INSUFFICIENT_WALLET_BALANCE": {
+    "en": "Insufficient wallet balance.",
+    "ar": "رصيد المحفظة غير كافٍ."
+  },
+  "MISSING_CHARGE_OR_PAYMENT_INTENT": {
+    "en": "Charge ID or payment intent is required to process refund.",
+    "ar": "معرّف عملية الخصم أو نية الدفع مطلوب لمعالجة الاسترداد."
+  },
+
+  "SUB_ORDER_ID_MISSING_IN_METADATA": {
+    "en": "Sub order ID is missing in payment metadata.",
+    "ar": "معرّف الطلب الفرعي مفقود في بيانات الدفع."
+  },
+
+  "SUB_ORDER_NOT_FOUND": {
+    "en": "Sub order not found.",
+    "ar": "لم يتم العثور على الطلب الفرعي."
+  },
+
+  "STRIPE_WEBHOOK_ERROR": {
+    "en": "Stripe webhook processing failed.",
+    "ar": "فشلت معالجة Webhook الخاصة بـ Stripe."
+  },
+  "INVALID_PARENT_ORDER": {
+    "en": "Invalid parent order ID.",
+    "ar": "معرّف الطلب الرئيسي غير صالح."
+  },
+
+  "ORDER_ALREADY_PAID_OR_AUTHORIZED": {
+    "en": "Order has already been paid or authorized.",
+    "ar": "تم دفع الطلب أو تفويضه مسبقًا."
+  },
+
+  "STRIPE_PI_FAILED": {
+    "en": "Failed to create Stripe payment intent.",
+    "ar": "فشل إنشاء نية الدفع عبر Stripe."
+  },
+
+  "NO_PAYMENT_INTENTS_CREATED": {
+    "en": "No payment intents were created.",
+    "ar": "لم يتم إنشاء أي نية دفع."
+  },
+
+  "PAYMENT_INTENTS_CREATED": {
+    "en": "Payment intents created successfully.",
+    "ar": "تم إنشاء نيات الدفع بنجاح."
+  },
+
+  "INVALID_EVENT_PAYLOAD": {
+    "en": "Invalid payment event payload.",
+    "ar": "بيانات حدث الدفع غير صالحة."
+  },
+
+  "EVENT_ALREADY_PROCESSED": {
+    "en": "This payment event has already been processed.",
+    "ar": "تمت معالجة حدث الدفع مسبقًا."
+  },
+
+  "PAYMENT_HANDLED": {
+    "en": "Payment processed successfully.",
+    "ar": "تمت معالجة الدفع بنجاح."
+  },
+
+  "PAYMENT_FAILED_HANDLED": {
+    "en": "Failed payment processed successfully.",
+    "ar": "تمت معالجة فشل الدفع بنجاح."
+  },
+
+  "INVALID_REFUND_PARAMS": {
+    "en": "Invalid refund parameters.",
+    "ar": "معلمات الاسترداد غير صالحة."
+  },
+
+  "NOTHING_TO_REFUND": {
+    "en": "There is no amount left to refund.",
+    "ar": "لا يوجد مبلغ متبقٍ للاسترداد."
+  },
+
+  "REFUND_CREATED": {
+    "en": "Refund created successfully.",
+    "ar": "تم إنشاء الاسترداد بنجاح."
+  },
+  "INVALID_PAYOUT_ID": {
+    "en": "Invalid payout ID.",
+    "ar": ""
+  },
+  "PAYOUT_ALREADY_PROCESSED_OR_INVALID_STATE": {
+    "en": "You cannot direct approve/reject please flow the steps",
+    "ar": ""
+  },
+  "INVALID_PAYOUT_STATE": {
+    "en": "Invalid payout state.",
+    "ar": ""
+  },
+  "PAYOUT_MUST_BE_IN_PROCESSING_STATE": {
+    "en": "Payout must be in processing state.",
+    "ar": ""
+  },
+  "PAYOUT_MARKED_PAID": {
+    "en": "Payout marked as paid successfully.",
+    "ar": ""
+  },
+  "PAYOUT_NOT_FOUND": {
+    "en": "Payout not found.",
+    "ar": ""
+  },
+  "PAYOUT_NOT_IN_PROCESSABLE_STATE": {
+    "en": "Payout is not in a processable state.",
+    "ar": ""
+  },
+  "PAYOUT_MARKED_FAILED": {
+    "en": "Payout marked as failed.",
+    "ar": ""
+  },
+  "UNAUTHORIZED": {
+    "en": "You are not authorized to perform this action.",
+    "ar": ""
+  },
+  "MERCHANT_PAYOUT_SUCCESS": {
+    "en": "Merchant payout completed successfully.",
+    "ar": ""
+  },
+  "NO_PENDING_PAYOUTS": {
+    "en": "No pending payouts found for this merchant.",
+    "ar": ""
+  },
+  "INSUFFICIENT_RESERVE_BALANCE": {
+    "en": "Insufficient reserve balance.",
+    "ar": ""
+  },
+  "MERCHANT_GROUP_PAYOUT_APPROVED": {
+    "en": "All pending payouts for the merchant have been approved.",
+    "ar": ""
+  },
+  "NO_PAYOUTS_IN_QUEUE": {
+    "en": "No payouts available in the queue.",
+    "ar": ""
+  },
+  "PAYOUT_BATCH_GENERATED": {
+    "en": "Payout batch generated successfully.",
+    "ar": ""
+  },
+  "BANK_PAYOUT_PROCESSING_DONE": {
+    "en": "Bank payout processing completed successfully.",
+    "ar": ""
+  },
+  "TITLE_REQUIRED": {
+    "en": "title required"
+  },
+  "DESCRIPTION_REQUIRED": {
+    "en": "Description is required."
+  },
+  "PRODUCT_UPDATE_SENT_FOR_APPROVAL": {
+    "en": "Your product update request has been sent to admin for approval"
+  },
+  "VARIANT_UPDATE_SENT_FOR_APPROVAL": {
+    "en": "Your Product Variant update request has been sent to admin for approval"
+  },
+  "MERCHANT_STATUS_UPDATED": {
+    "en": "Merchant Account status update"
+  },
+  "MOBILE_OR_COUNTRY_CODE_REQUIRED": {
+    "en": "Either mobile number or country code is required."
+  },
+  "ACCOUNT_NOT_EXIST": {
+    "en": "Account with the provided details does not exist. Please Register first."
+  },
+  "MAX_4_ADDRESS_ALLOWED": {
+    "en": "Maximum 4 addresses are allowed. Delete an existing address to add a new one."
+  }
+}

@@ -1,0 +1,6 @@
+Merchant Name,Account Holder,Account Number,IFSC,Amount,Method,Payout ID
+,Bhupinder Singh,123456789012,HDFC0001234,100,bank_transfer,693aa8854514bc77014ead53
+,Bhupinder Singh,123456789012,HDFC0001234,100,bank_transfer,693aa8bd4514bc77014ead5d
+,Bhupinder Singh,123456789012,HDFC0001234,300,bank_transfer,693bb1a630e1a744800607e6
+,Bhupinder Singh,123456789012,HDFC0001234,300,bank_transfer,693bd292b0cc29e05ccd954a
+,Bhupinder Singh,123456789012,HDFC0001234,50,bank_transfer,693bd3f4cae6884d9f739863

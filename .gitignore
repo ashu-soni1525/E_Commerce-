@@ -1,0 +1,9 @@
+node_modules
+public/reports
+public/invoice
+public/files
+public/uploads
+package-lock.json
+.vscode
+.env
+.DS_Store
